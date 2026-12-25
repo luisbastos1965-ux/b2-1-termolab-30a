@@ -1,6 +1,6 @@
 export type FlowStage = "lobby" | "confirm" | "bench" | "verify" | "verdict";
 
-export type StationId = "porto" | "braganca" | "penhas-douradas" | "faro";
+export type StationId = "porto" | "braganca" | "penhas-douradas" | "faro" | "lisboa" | "evora";
 
 export type ClimateSubtype =
   | "mediterraneo-maritimo"

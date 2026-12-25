@@ -54,7 +54,7 @@ export const STATION_SERIES: readonly StationSeries[] = [
       [230, 195, 142, 138, 114, 56, 22, 24, 84, 186, 242, 280]
     ),
   },
-  {
+    {
     id: "faro",
     name: "Faro",
     altitudeM: 8,
@@ -65,7 +65,36 @@ export const STATION_SERIES: readonly StationSeries[] = [
     annualPrecipMm: 509,
     series: buildSeries(
       [11.9, 12.7, 14.2, 15.6, 18.1, 21.5, 24.0, 23.8, 21.8, 18.5, 14.9, 12.7],
-      [74, 56, 38, 36, 22, 6, 2, 4, 18, 52, 84, 174]
+      [74, 56, 38, 36, 22, 6, 2, 4, 18, 52, 84, 74]
+    ),
+  },
+  // Fonte: IPMA, normais 1971–2000 (Lisboa/Instituto Geofísico e Évora/Cidade)
+  {
+    id: "lisboa",
+    name: "Lisboa",
+    altitudeM: 77,
+    referencePeriod: "1971–2000 (30 anos)",
+    expectedSubtype: "temperado-mediterraneo",
+    expectedLabel: "Temperado mediterrânico",
+    annualMeanTempC: 17,
+    annualPrecipMm: 726,
+    series: buildSeries(
+      [11.3, 12.6, 14.3, 15.3, 17.3, 20.3, 22.7, 22.9, 21.7, 18.4, 14.8, 12.4],
+      [97, 90, 51, 65, 56, 17, 6, 7, 29, 80, 107, 122]
+    ),
+  },
+  {
+    id: "evora",
+    name: "Évora",
+    altitudeM: 309,
+    referencePeriod: "1971–2000 (30 anos)",
+    expectedSubtype: "temperado-mediterraneo",
+    expectedLabel: "Temperado mediterrânico",
+    annualMeanTempC: 15.9,
+    annualPrecipMm: 609,
+    series: buildSeries(
+      [9.3, 10.4, 12.4, 13.5, 16.2, 20.2, 23.2, 23.3, 21.4, 17, 13, 10.4],
+      [79, 67, 42, 58, 50, 20, 9, 7, 30, 70, 76, 103]
     ),
   },
 ];

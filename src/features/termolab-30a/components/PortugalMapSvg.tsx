@@ -27,12 +27,14 @@ const PINS: Record<StationId, { at: LonLat; dx: number; dy: number; anchor: "sta
   porto: { at: [-8.61, 41.15], dx: -17, dy: 0, anchor: "end" },
   braganca: { at: [-6.76, 41.81], dx: -4, dy: 28, anchor: "middle" },
   "penhas-douradas": { at: [-7.56, 40.41], dx: 0, dy: 29, anchor: "middle" },
+  lisboa: { at: [-9.15, 38.72], dx: -16, dy: -2, anchor: "end" },
+  evora: { at: [-7.9, 38.57], dx: 15, dy: 0, anchor: "start" },
   faro: { at: [-7.93, 37.02], dx: 0, dy: -34, anchor: "middle" },
 };
 
 interface PortugalMapSvgProps {
   stations: readonly StationSeries[];
-  selectedStationId: StationId;
+  selectedStationId: StationId | null;
   onSelectStation: (station: StationSeries) => void;
   className?: string;
 }
@@ -74,7 +76,7 @@ export function PortugalMapSvg({ stations, selectedStationId, onSelectStation, c
             </text>
           );
         })}
-        <text transform="translate(12 300) rotate(-90)" textAnchor="middle" className="fill-blue-300/70 text-[13px] italic">
+        <text transform="translate(12 230) rotate(-90)" textAnchor="middle" className="fill-blue-300/70 text-[13px] italic">
           Oceano Atlântico
         </text>
         <text transform="translate(292 250) rotate(-90)" textAnchor="middle" className="fill-stone-500 text-[13px] tracking-widest">
